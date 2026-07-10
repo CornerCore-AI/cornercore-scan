@@ -1,0 +1,8 @@
+src/cornercore_scan/thresholds_private.py
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.cornercore_scan_log.jsonl
+.pytest_cache/

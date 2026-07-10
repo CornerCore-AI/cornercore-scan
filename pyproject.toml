@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cornercore-scan"
+version = "0.1.0"
+description = "Reference-free static-weight backdoor scanner for LoRA adapters"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "PolyForm-Noncommercial-1.0.0" }
+authors = [{ name = "CornerCore AI Inc." }]
+keywords = ["lora", "backdoor", "ai-security", "model-verification", "adapter", "safetensors"]
+dependencies = ["numpy>=1.21", "safetensors>=0.4"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://cornercore.ai"
+Repository = "https://github.com/CornerCore-AI/cornercore-scan"
+
+[project.scripts]
+cornercore-scan = "cornercore_scan.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
